@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>포트폴리오 | 김하늘</title>
+  <meta name="description" content="프론트엔드 개발자 김하늘의 프로젝트 모음입니다.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">&lt;<span>haneul</span> /&gt;</a>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="index.html">홈</a>
+        <a href="portfolio.html" class="active" aria-current="page">포트폴리오</a>
+        <a href="index.html#contact">연락처</a>
+      </nav>
+      <button class="menu-btn" aria-label="메뉴 열기"><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container reveal">
+        <p class="section-label">// portfolio</p>
+        <h1 class="section-title" style="font-size:clamp(36px,5vw,56px)">프로젝트</h1>
+        <p class="section-desc">지금까지 만든 웹·모바일·데스크톱 프로젝트입니다. 카드를 누르면 자세한 설명과 사용 기술을 볼 수 있어요.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="projects-grid" id="all-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© <span data-year></span> 김하늘. All rights reserved.</span>
+      <span>Built with vanilla HTML · CSS · JS</span>
+    </div>
+  </footer>
+
+  <!-- 프로젝트 상세 팝업 -->
+  <div class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" data-close aria-label="닫기">×</button>
+      <div class="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
